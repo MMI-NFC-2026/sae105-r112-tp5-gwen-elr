@@ -1,6 +1,6 @@
-- nom :
-- prénom :
-- URL Netlify :
+- nom : Jurquet
+- prénom : Ewen
+- URL Netlify : https://splendorous-biscuit-a8789d.netlify.app
 
 # Travail
 
