@@ -40,7 +40,7 @@ img[data-full-img] {
 #lightbox {
 }
 #lightbox[open] {
-  animation: ________ 600ms;
+  animation: _______ 600ms;
 }
 @keyframes ________ {
   from {
